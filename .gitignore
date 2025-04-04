@@ -1,0 +1,66 @@
+# Build
+bin/
+obj/
+out/
+
+# VS Code
+.vscode/
+
+# Visual Studio
+*.user
+*.suo
+*.vsp
+*.vspx
+*.vspscc
+*.vssscc
+*.ncb
+*.aps
+*.pch
+*.o
+*.obj
+*.tlb
+*.tlh
+*.bak
+*.cache
+*.ilk
+*.log
+*.lib
+*.sdf
+*.ipch
+*.tlog
+*.log
+*.pgc
+*.pgd
+*.opendb
+*.VC.db
+.vs/
+
+# Rider
+.idea/
+*.sln.iml
+
+# Configurações locais
+appsettings.Development.json
+secrets.json
+
+# Pacotes NuGet
+*.nupkg
+packages/
+project.lock.json
+project.assets.json
+
+# Diretórios gerados
+TestResults/
+node_modules/
+wwwroot/node_modules/
+dist/
+coverage/
+
+# Logs
+*.log
+logs/
+
+# Dados temporários
+*.tmp
+*.temp
+*.cache/

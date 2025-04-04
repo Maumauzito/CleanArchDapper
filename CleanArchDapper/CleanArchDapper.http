@@ -1,0 +1,6 @@
+@CleanArchDapper_HostAddress = http://localhost:5041
+
+GET {{CleanArchDapper_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
